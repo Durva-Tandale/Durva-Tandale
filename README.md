@@ -8,16 +8,15 @@ I enjoy exploring different domains and always aim to grow and share what I lear
 ### 🧰 My Skillset
 
 - **Languages & Frameworks:** Python, JavaScript (ES6+), HTML, CSS  
-- **Web Development:** Node.js, Express, React (or mention any front-end library you use)  
+- **Web Development:** Node.js, Express, React   
 - **Tools & Platforms:** Git, GitHub, VS Code, REST APIs  
-- **Databases & Storage:** SQL / NoSQL (whatever you use)  
-- **Others:** (add here anything else: machine learning, cloud, mobile dev, etc.)
+- **Databases & Storage:** SQL / NoSQL [Mongo_DB]
 
 ---
 
 ### 🚀 Currently Learning & Exploring
 
-- Diving deeper into **React / Next.js / other front-end frameworks**  
+- Diving deeper into **Next.js flask**  
 - Exploring **Machine Learning / AI** concepts  
 - Building projects to apply what I learn — always experimenting and iterating
 
